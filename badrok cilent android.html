@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحميل ملف APK</title>
+    <style>
+        :root {
+            font-family: Tahoma, Arial, sans-serif;
+            color: #172033;
+            background: #f4f7fb;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            display: grid;
+            place-items: center;
+        }
+
+        .catalog {
+            width: min(760px, calc(100% - 32px));
+            padding: 24px;
+            border-radius: 16px;
+            background: #fff;
+            box-shadow: 0 12px 32px rgba(23, 32, 51, 0.12);
+        }
+
+        h1 {
+            margin: 0 0 8px;
+            font-size: 24px;
+        }
+
+        .description {
+            margin: 0 0 20px;
+            color: #536176;
+        }
+
+        .file-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+        }
+
+        .file-card {
+            padding: 18px;
+            border: 1px solid #dce3ed;
+            border-radius: 12px;
+            background: #f9fbfe;
+        }
+
+        .file-image {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            margin-bottom: 14px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .file-card h2 {
+            margin: 0 0 14px;
+            font-size: 18px;
+            overflow-wrap: anywhere;
+        }
+
+        .download-link {
+            width: 100%;
+            height: 48px;
+            display: grid;
+            place-items: center;
+            border: 0;
+            border-radius: 10px;
+            background: #2563eb;
+            color: #fff;
+            font: inherit;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .download-link:hover {
+            background: #1d4ed8;
+        }
+    </style>
+</head>
+<body>
+    <main class="catalog">
+        <h1>الملفات المتاحة للتحميل</h1>
+        <p class="description">اختر الملف الذي تريد تحميله.</p>
+        <div class="file-grid">
+            <section class="file-card">
+                <img class="file-image" src="ware-client-screenshot.jpg" alt="صورة واجهة Ware">
+                <h2>Ware_0.3.1.apk</h2>
+                <a class="download-link"
+                   href="https://download2443.mediafire.com/wlcuh5t420vga5sTR-sDUWxjqwl6LIal5pAIEX6ifuiepHvo4KknCOAXadJovBD6P46moseXUpzw6VIf_-EZj23oHWsPRzzLPCP8wo8dS_-_95cC94u7RTkLKPFJ_EAshsa2PKSaX-GIxOTZ0G5kO7PIFUPLULpClNO55b4ai_2eo9c/t6wjoxqnv26u4ma/Ware_0.3.1.apk"
+                   target="_blank" rel="noopener noreferrer"
+                   onclick="return confirm('هل تريد تحميل Ware_0.3.1.apk؟')">تحميل</a>
+            </section>
+            <section class="file-card">
+                <img class="file-image" src="ware-client-screenshot.jpg" alt="صورة Real.exe">
+                <h2>Real.exe</h2>
+                <a class="download-link"
+                   href="Real.exe"
+                   download="Real.exe"
+                   onclick="return confirm('هل تريد تحميل Real.exe؟')">تحميل</a>
+            </section>
+            <section class="file-card">
+                <h2>Anubis-1.0.jar</h2>
+                <a class="download-link"
+                   href="Anubis-1.0.jar"
+                   download="Anubis-1.0.jar"
+                   onclick="return confirm('هل تريد تحميل Anubis-1.0.jar؟')">تحميل</a>
+            </section>
+            <section class="file-card">
+                <h2>MinarexFree.exe</h2>
+                <a class="download-link"
+                   href="MinarexFree.exe"
+                   download="MinarexFree.exe"
+                   onclick="return confirm('هل تريد تحميل MinarexFree.exe؟')">تحميل</a>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
